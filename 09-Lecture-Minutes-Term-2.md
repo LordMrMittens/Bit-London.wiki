@@ -12,6 +12,3 @@
 ![](https://i.ibb.co/WGnvCWs/Minutes-week-7.jpg)
 ### Week8
 ![](https://i.ibb.co/kHK6Xq8/Minutes-week-8.jpg)
-### Week9
-
-### Week10
